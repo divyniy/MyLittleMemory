@@ -7249,7 +7249,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   arguments:
   - {fileID: 1029845052}
-  data: []
+  data:
+  - {fileID: 11400000, guid: 429ff8437e0e82541988117295b0018a, type: 2}
 --- !u!65 &1029845056
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7944,7 +7945,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   arguments:
   - {fileID: 1797267839}
-  data: []
+  data:
+  - {fileID: 11400000, guid: 429ff8437e0e82541988117295b0018a, type: 2}
 --- !u!65 &1797267841
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8068,7 +8070,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   arguments:
   - {fileID: 1846968388}
-  data: []
+  data:
+  - {fileID: 11400000, guid: 2bbc4f2eaf6325f4480859292502e8c3, type: 2}
 --- !u!65 &1846968390
 BoxCollider:
   m_ObjectHideFlags: 0
