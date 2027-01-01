@@ -1,19 +1,13 @@
 using UnityEngine;
 
-public class PlayerController : MonoBehaviour
+public class PlayerController : MonoBehaviour, IService
 {
     [SerializeField] private PlayerConfigWraper config;
     private PlayerMover mover;
 
     private void Start()
     {
-        if(config == null)
-        {
-            config = Resources.Load<PlayerConfigWraper>("PlayerConfig");
-        }
-
-        mover = new PlayerMover(config.data, transform);
-        mover.ChangeCursor(true);
+        
     }
 
     private void FixedUpdate()
@@ -27,6 +21,21 @@ public class PlayerController : MonoBehaviour
     private void LateUpdate()
     {
         mover.LateUpdate();
+    }
+    public void SetFreeze()
+    {
+        mover.ChangeFreeze(!mover.isFreezed);
+    }
+
+    public void Init()
+    {
+        if(config == null)
+        {
+            config = Resources.Load<PlayerConfigWraper>("PlayerConfig");
+        }
+
+        mover = new PlayerMover(config.data, transform);
+        mover.ChangeCursor(true);
     }
 }
 
@@ -81,7 +90,6 @@ public class PlayerMover
 
         rb.linearVelocity =  moveDirection ;
     }
-    private bool IsGrounded => Physics.Raycast(rb.position, -player.up, 2);
     private void Look()
     {
         camera.rotation = Quaternion.Euler(new Vector3(yMouse,xMouse,0));
@@ -106,6 +114,8 @@ public class PlayerMover
     {
         Cursor.lockState = newState ? CursorLockMode.Locked : CursorLockMode.Confined;
     }
+    private bool IsGrounded => Physics.Raycast(rb.position, -player.up, 2);
+    public bool isFreezed => freezed;
 }
 
 

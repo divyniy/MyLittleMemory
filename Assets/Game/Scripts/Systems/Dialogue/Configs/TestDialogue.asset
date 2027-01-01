@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1489ad9aecb415942b09a1aaebd678aa, type: 3}
+  m_Name: TestDialogue
+  m_EditorClassIdentifier:
+  nodes:
+  - phrase: Стой, где стоишь. Ночь сегодня не для гостей.
+    author: Незнакомец
+    nextId: 1
+    keyRequired:
+    options: []
+  - phrase: В доме тепло... но огонь в очаге погас много лет назад.
+    author: Незнакомец
+    nextId: 2
+    keyRequired:
+    options: []
+  - phrase: Ты ведь тоже слышишь<!>шёпот</!> из-за двери?
+    author: Незнакомец
+    nextId: 5
+    keyRequired:
+    options:
+    - text: Да... я его слышу.
+      nextId: 3
+    - text: Нет. За дверью тихо.
+      nextId: 4
+  - phrase: Значит, дверь уже запомнила тебя. Не открывай её, что бы ни просило изнутри.
+    author: Незнакомец
+    nextId: 5
+    keyRequired:
+    options: []
+  - phrase: Значит, оно ещё дремлет. Уходи, пока не проснулось.
+    author: Незнакомец
+    nextId: 5
+    keyRequired:
+    options: []
+  - phrase: Скажи мне... зачем ты вообще пришёл в этот лес?
+    author: Незнакомец
+    nextId: 8
+    keyRequired:
+    options:
+    - text: Я ищу дорогу домой.
+      nextId: 6
+    - text: Я не помню, зачем пришёл.
+      nextId: 7
+  - phrase: Все, кто заходил так далеко, говорили так. Ни один не дошёл обратно.
+    author: Незнакомец
+    nextId: 8
+    keyRequired:
+    options: []
+  - phrase: Плохая память — тихий щит. Не снимай его.
+    author: Незнакомец
+    nextId: 8
+    keyRequired:
+    options: []
+  - phrase: Забудь мои слова. Иди по снегу, пока следы не замело.
+    author: Незнакомец
+    nextId: -1
+    keyRequired:
+    options: []
